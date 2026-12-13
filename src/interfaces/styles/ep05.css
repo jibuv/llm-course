@@ -1,0 +1,23 @@
+/* ep05.css — episode 5, "Generating text" (The Wheel): the plum world. */
+
+[data-world="ep05"] {
+  --colour-deep-water: #5A1748;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-logit: #7FE7FF;
+  --tone-prob: #FFC23D;
+  --tone-s1: #FFC23D;
+  --tone-s2: #7FC8FF;
+  --tone-s3: #FF8FB1;
+  --tone-s4: #C8F25A;
+  --tone-deep: #5A1748;
+}
+
+.ep05-slice { stroke: #5A1748; stroke-width: 4; }
+.ep05-pointer { fill: var(--colour-paper); }
+.ep05-band { stroke: #5A1748; stroke-width: 3; }
+.ep05-mark { stroke: var(--colour-paper); stroke-width: 4; }
+.ep05-cut { stroke: var(--tone-wrong); stroke-width: 4; stroke-dasharray: 10 6; }

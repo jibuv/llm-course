@@ -1,0 +1,20 @@
+/* ep06.css — episode 6, "Context, memory and prompt design" (The Scroll): the wine world. */
+
+[data-world="ep06"] {
+  --colour-deep-water: #4C1D2E;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF7A59;
+  --colour-lime-gold: #C8F25A;
+  --tone-cache: #FFC23D;
+  --tone-cost: #FF7A59;
+  --tone-edge: #7FE7FF;
+  --tone-deep: #4C1D2E;
+}
+
+.ep06-slot { fill: rgba(255, 244, 214, 0.05); stroke: rgba(255, 244, 214, 0.3); stroke-width: 2; stroke-dasharray: 8 6; }
+.ep06-window { fill: none; stroke: var(--tone-edge); stroke-width: 5; }
+.ep06-cell { fill: rgba(255, 194, 61, 0.12); stroke: var(--tone-cache); stroke-width: 2; }
+.ep06-bar { fill: var(--tone-cost); }
+.ep06-scroll { fill: #F4E6C8; opacity: 0.08; }

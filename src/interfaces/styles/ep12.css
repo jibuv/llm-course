@@ -1,0 +1,23 @@
+/* ep12.css — episode 12, "Judging models" (The Arena): the royal-purple world. */
+
+[data-world="ep12"] {
+  --colour-deep-water: #3B1C6B;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-score: #FFC23D;
+  --tone-noise: #7FE7FF;
+  --tone-a: #FF8FB1;
+  --tone-b: #3DDBB5;
+}
+
+.ep12-axis { stroke: rgba(251, 241, 220, 0.6); stroke-width: 3; }
+.ep12-grid { stroke: rgba(251, 241, 220, 0.18); stroke-width: 2; }
+.ep12-bar { stroke: var(--tone-noise); stroke-width: 6; stroke-linecap: round; }
+.ep12-card { fill: rgba(127, 231, 255, 0.10); stroke: var(--tone-noise); stroke-width: 3; }
+.ep12-true { stroke: var(--tone-prompt); stroke-width: 3; stroke-dasharray: 12 10; }
+
+/* A label that may sit on a line: a halo in the world's colour keeps it readable. */
+.ep12-halo { paint-order: stroke; stroke: var(--colour-deep-water); stroke-width: 6px; stroke-linejoin: round; }

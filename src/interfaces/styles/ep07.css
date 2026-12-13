@@ -1,0 +1,17 @@
+/* ep07.css — episode 7, "How models are made" (The Workshop): the bronze world. */
+
+[data-world="ep07"] {
+  --colour-deep-water: #5A3413;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-change: #FF8FB1;
+  --tone-teacher: #7FE7FF;
+  --tone-student: #FFC23D;
+  --tone-deep: #5A3413;
+}
+
+.ep07-row { fill: rgba(255, 244, 214, 0.05); stroke: rgba(255, 244, 214, 0.2); stroke-width: 2; }
+.ep07-card { fill: #FBF1DC; }

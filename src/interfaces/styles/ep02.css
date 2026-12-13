@@ -1,0 +1,38 @@
+/* ep02.css — episode 2, "Text into numbers": the indigo world. */
+
+[data-world="ep02"] {
+  --colour-deep-water: #26206A;  /* stage background */
+  --colour-teal: #7FE7FF;        /* blade: cuts and merges */
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;       /* wrong */
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;   /* right */
+  --tone-blade: #7FE7FF;
+}
+
+.ep02-label { font-family: var(--font-figure); font-size: 26px; fill: var(--colour-paper); }
+.ep02-small { font-family: var(--font-figure); font-size: 22px; fill: var(--colour-paper); font-variant-numeric: tabular-nums; }
+.ep02-big { font-family: var(--font-figure); font-size: 72px; fill: var(--colour-paper); font-variant-numeric: tabular-nums; }
+.ep02-title { font-family: var(--font-caption); font-size: 56px; fill: var(--tone-prompt); }
+.ep02-zero { stroke: rgba(251, 241, 220, 0.5); stroke-width: 2; }
+.ep02-blade { fill: var(--tone-blade); }
+.ep02-line { stroke: rgba(251, 241, 220, 0.35); stroke-width: 2; fill: none; }
+.ep02-s1-word { font-family: var(--font-token); }
+.ep02-cell { fill: rgba(255, 244, 214, 0.08); stroke: rgba(255, 244, 214, 0.5); stroke-width: 2; }
+.ep02-cell-text { font-family: var(--font-token); font-size: 30px; fill: var(--tone-prompt); }
+.ep02-gate { fill: var(--colour-ember); }
+.ep02-cell-number { font-family: var(--font-figure); font-size: 30px; fill: var(--colour-paper); font-variant-numeric: tabular-nums; }
+.ep02-bpe-mark { fill: none; stroke: var(--tone-blade); stroke-width: 4; }
+.ep02-spot { font-family: var(--font-token); font-size: 40px; }
+.ep02-scale-bar { fill: var(--tone-blade); fill-opacity: 0.75; }
+.ep02-strike { stroke: var(--tone-wrong); stroke-width: 5; stroke-linecap: round; }
+.ep02-ghost { fill: rgba(127, 231, 255, 0.05); stroke: rgba(127, 231, 255, 0.4); stroke-width: 2; stroke-dasharray: 10 8; }
+.ep02-row-plate { fill: rgba(255, 244, 214, 0.04); }
+.ep02-row-lit { fill: rgba(127, 231, 255, 0.22); }
+.ep02-near-plate { fill: rgba(255, 244, 214, 0.04); stroke: rgba(255, 244, 214, 0.2); stroke-width: 2; transition: fill 200ms, stroke 200ms; }
+.ep02-near .ep02-near-plate { fill: rgba(127, 231, 255, 0.3); stroke: var(--tone-blade); }
+.ep02-axis { stroke-width: 3; opacity: 0.7; }
+.ep02-arrow-line { stroke-width: 6; stroke-linecap: round; }
+.ep02-arc { fill: none; stroke-width: 4; stroke-dasharray: 8 6; }
+.ep02-gauge { stroke: rgba(251, 241, 220, 0.6); stroke-width: 4; stroke-linecap: round; }
+.ep02-link { fill: none; stroke: var(--tone-blade); stroke-width: 3; stroke-dasharray: 10 8; }

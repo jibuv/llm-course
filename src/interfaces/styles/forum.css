@@ -1,0 +1,23 @@
+/* forum.css — The Forum: the capstone's plum world and its command-line pills. */
+
+[data-world="forum"] {
+  --colour-deep-water: #3A2340;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-flag: #7FE7FF;
+  --tone-fit: #3DDBB5;
+  --tone-over: #FF4F6D;
+}
+
+.forum-pill-plate { fill: rgba(255, 244, 214, 0.06); stroke: rgba(255, 244, 214, 0.35); stroke-width: 2; }
+.forum-pill-text { font-family: var(--font-token); fill: var(--colour-paper); }
+.forum-pill { transition: opacity 300ms; }
+.forum-pill-lit .forum-pill-plate { stroke: var(--tone-flag); stroke-width: 3; fill: rgba(127, 231, 255, 0.14); }
+.forum-pill-lit .forum-pill-text { fill: var(--tone-flag); }
+.forum-pill-dim { opacity: 0.35; }
+.forum-bar-fit { fill: var(--tone-fit); }
+.forum-bar-over { fill: var(--tone-over); }
+.forum-limit { stroke: var(--colour-amber); stroke-width: 3; stroke-dasharray: 10 8; }

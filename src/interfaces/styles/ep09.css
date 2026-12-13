@@ -1,0 +1,19 @@
+/* ep09.css — episode 9, "Hardware and running it locally" (The Engine Room): deep violet. */
+
+[data-world="ep09"] {
+  --colour-deep-water: #3D2A5C;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --tone-mem: #3DDBB5;
+  --tone-gpu: #7FE7FF;
+  --tone-slow: #FF4F6D;
+  --tone-deep: #3D2A5C;
+}
+
+.ep09-box { fill: rgba(61, 219, 181, 0.10); stroke: var(--tone-mem); stroke-width: 4; }
+.ep09-gpu { fill: rgba(127, 231, 255, 0.12); stroke: var(--tone-gpu); stroke-width: 4; }
+.ep09-track { fill: rgba(251, 241, 220, 0.08); stroke: rgba(251, 241, 220, 0.5); stroke-width: 2; }
+.ep09-cap { stroke: var(--tone-slow); stroke-width: 4; stroke-dasharray: 10 8; }
+.ep09-dial { fill: rgba(255, 194, 61, 0.08); stroke: var(--tone-sun); stroke-width: 6; }
+.ep09-hand { stroke: var(--tone-sun); stroke-width: 6; stroke-linecap: round; }

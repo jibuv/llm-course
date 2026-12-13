@@ -1,0 +1,22 @@
+/* ep03.css — episode 3, "Neural network basics" (The Training Hall): the forest world. */
+
+[data-world="ep03"] {
+  --colour-deep-water: #0F4A3C;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF7A59;
+  --colour-lime-gold: #C8F25A;
+  --tone-loss: #FF7A59;
+  --tone-grad: #7FE7FF;
+  --tone-weight: #FFC23D;
+}
+
+.ep03-cell { fill: rgba(255, 244, 214, 0.07); stroke: rgba(255, 244, 214, 0.4); stroke-width: 2; }
+.ep03-node { fill: #0F4A3C; stroke: var(--tone-prompt); stroke-width: 4; }
+.ep03-node-off { stroke: rgba(255, 244, 214, 0.3); }
+.ep03-wire { stroke: var(--tone-weight); stroke-width: 2; opacity: 0.35; }
+.ep03-curve { fill: none; stroke: var(--tone-loss); stroke-width: 5; }
+.ep03-axis { stroke: rgba(251, 241, 220, 0.5); stroke-width: 2; }
+.ep03-arrow { stroke: var(--tone-grad); stroke-width: 5; marker-end: none; }
+.ep03-zero { stroke: rgba(251, 241, 220, 0.6); stroke-width: 2; }

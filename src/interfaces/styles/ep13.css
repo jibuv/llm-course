@@ -1,0 +1,19 @@
+/* ep13.css — episode 13, "Reading papers and release notes" (The Reading Room): the sepia world. */
+
+[data-world="ep13"] {
+  --colour-deep-water: #4B3621;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-claim: #FFC23D;
+  --tone-evidence: #3DDBB5;
+  --tone-missing: #FF4F6D;
+}
+
+.ep13-page { fill: rgba(255, 244, 214, 0.07); stroke: rgba(255, 244, 214, 0.55); stroke-width: 3; }
+.ep13-rule { stroke: rgba(255, 244, 214, 0.35); stroke-width: 2; }
+.ep13-mark { fill: rgba(255, 194, 61, 0.22); }
+.ep13-hit { fill: rgba(61, 219, 181, 0.22); }
+.ep13-miss { fill: rgba(255, 79, 109, 0.25); }

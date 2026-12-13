@@ -1,0 +1,19 @@
+/* ep08.css — episode 8, "Quantisation and file formats" (The Press): the steel-blue world. */
+
+[data-world="ep08"] {
+  --colour-deep-water: #1F3F66;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-full: #FFF4D6;
+  --tone-round: #FFC23D;
+  --tone-scale: #7FE7FF;
+  --tone-deep: #1F3F66;
+}
+
+.ep08-axis { stroke: rgba(251, 241, 220, 0.6); stroke-width: 3; }
+.ep08-tick { stroke: var(--tone-scale); stroke-width: 2; }
+.ep08-err { stroke: var(--tone-wrong); stroke-width: 3; }
+.ep08-press { fill: rgba(127, 231, 255, 0.12); stroke: var(--tone-scale); stroke-width: 4; }

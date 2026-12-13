@@ -1,0 +1,24 @@
+/* ep01.css — episode 1, "The big picture" (The Overlook): the dusk world. */
+
+[data-world="ep01"] {
+  --colour-deep-water: #1B2F6B;
+  --colour-teal: #7FC8FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-sky: #7FC8FF;
+  --tone-rose: #FF8FB1;
+  --tone-sun: #FFC23D;
+}
+.ep01-word { font-family: var(--font-token); font-size: 26px; fill: var(--colour-paper); opacity: 0.85; }
+.ep01-mark { fill: rgba(127, 200, 255, 0.18); stroke: var(--tone-sky); stroke-width: 3; }
+.ep01-next { fill: rgba(255, 194, 61, 0.2); stroke: var(--tone-sun); stroke-width: 3; }
+.ep01-dot { fill: var(--tone-rose); }
+.ep01-curve { fill: none; stroke: var(--tone-rose); stroke-width: 5; stroke-linejoin: round; }
+.ep01-axis { stroke: rgba(251, 241, 220, 0.5); stroke-width: 2; }
+.ep01-door { fill: rgba(255, 244, 214, 0.06); stroke-width: 4; }
+.ep01-journey { stroke: var(--tone-prompt); stroke-width: 10; stroke-linecap: round; }
+.ep01-stop { fill: #1B2F6B; stroke: var(--tone-prompt); stroke-width: 5; }
+.ep01-model { fill: rgba(255, 143, 177, 0.12); stroke: var(--tone-rose); stroke-width: 4; }
+.ep01-flow { fill: none; stroke: var(--tone-prompt); stroke-width: 4; stroke-dasharray: 10 8; opacity: 0.8; }

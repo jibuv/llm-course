@@ -1,0 +1,20 @@
+/* lab.css — The Lab's four exercises: deep greens and slates, one per exercise. */
+
+[data-world="lab1"], [data-world="lab2"], [data-world="lab3"], [data-world="lab4"] {
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+}
+
+[data-world="lab1"] { --colour-deep-water: #1E3A34; }
+[data-world="lab2"] { --colour-deep-water: #26361C; }
+[data-world="lab3"] { --colour-deep-water: #3A2E1E; }
+[data-world="lab4"] { --colour-deep-water: #1E2F3A; }
+
+.lab-card { fill: rgba(251, 241, 220, 0.06); stroke: rgba(251, 241, 220, 0.35); stroke-width: 2; }
+.lab-step { fill: rgba(61, 219, 181, 0.12); stroke: #3DDBB5; stroke-width: 3; }
+.lab-curve { fill: none; stroke: var(--tone-sun); stroke-width: 5; stroke-linejoin: round; }
+.lab-axis { stroke: rgba(251, 241, 220, 0.5); stroke-width: 2; }
+.lab-bar { fill: var(--tone-sun); }
+.lab-bar-track { fill: rgba(251, 241, 220, 0.1); }
+.lab-mark { stroke: var(--tone-wrong); stroke-width: 3; stroke-dasharray: 8 6; }

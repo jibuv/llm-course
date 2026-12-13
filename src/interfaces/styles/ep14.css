@@ -1,0 +1,17 @@
+/* ep14.css — episode 14, "Traps and failures" (The Repair Shop): the workshop-teal world. */
+
+[data-world="ep14"] {
+  --colour-deep-water: #21404A;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-symptom: #FF4F6D;
+  --tone-cause: #FFC23D;
+  --tone-fix: #C8F25A;
+}
+
+.ep14-ticket { fill: rgba(251, 241, 220, 0.08); stroke: var(--tone-symptom); stroke-width: 3; }
+.ep14-settings { fill: rgba(127, 231, 255, 0.08); stroke: rgba(127, 231, 255, 0.6); stroke-width: 2; }
+.ep14-divider { stroke: rgba(251, 241, 220, 0.35); stroke-width: 2; stroke-dasharray: 8 8; }

@@ -1,0 +1,21 @@
+/* ep11.css — episode 11, "Around the model" (The Harbour): the ocean world. */
+
+[data-world="ep11"] {
+  --colour-deep-water: #0D4B6E;
+  --colour-teal: #7FE7FF;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #FF8FB1;
+  --colour-lime-gold: #C8F25A;
+  --tone-doc: #FFF4D6;
+  --tone-query: #FFC23D;
+  --tone-tool: #FF8FB1;
+  --tone-draft: #7FE7FF;
+}
+
+.ep11-card { fill: rgba(255, 244, 214, 0.07); stroke: rgba(255, 244, 214, 0.35); stroke-width: 2; }
+.ep11-box { fill: #145D80; stroke: var(--tone-draft); stroke-width: 3; }
+.ep11-link { stroke: rgba(251, 241, 220, 0.5); stroke-width: 3; fill: none; }
+.ep11-zero { stroke: rgba(251, 241, 220, 0.4); stroke-width: 2; }
+.ep11-track { fill: rgba(255, 244, 214, 0.08); }
+.ep11-cut { stroke: var(--tone-wrong); stroke-width: 3; }
