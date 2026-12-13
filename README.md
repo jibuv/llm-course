@@ -19,7 +19,8 @@ Open **`dist/index.html`** in any modern browser. It is one offline file: no ins
 - **The Lab:** four build-from-scratch exercises and four hands-on guides.
 - **The Forum:** 19 real, sourced cases and a capstone.
 - **The Index:** a searchable glossary of 203 terms. **Results:** weak topics and spaced review.
-- A cram guide of the whole course was produced separately as a Word document.
+- **Extras** (`extras/`): a Word cram guide to the whole course, and a subject-neutral course kit
+  for building another course with the same engine.
 
 ## Build and test
 
@@ -41,3 +42,4 @@ No packages to install. Figures are regenerated with `python3 tools/bible/make_f
 | `design/` | Course bible, visual design plan, engineering brief, module designs |
 | `TODO.md`, `CHANGELOG.md`, `LEARNINGS.md` | Plan, release history, lessons learned |
 | `HANDOVER.md` | The original handover brief the course was built from |
+| `extras/` | The cram guide (Word) and the reusable course kit; see `extras/README.md` |

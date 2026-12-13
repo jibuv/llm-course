@@ -3,3 +3,5 @@ __pycache__/
 node_modules/
 tools/.check/
 *.tmp
+extras/cram-guide/source/charts/
+extras/cram-guide/source/*.docx
