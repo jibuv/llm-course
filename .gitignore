@@ -5,3 +5,6 @@ tools/.check/
 *.tmp
 extras/cram-guide/source/charts/
 extras/cram-guide/source/*.docx
+extras/cram-sheet/source/charts/
+extras/cram-sheet/source/*.docx
+extras/cram-sheet/source/*.pdf
